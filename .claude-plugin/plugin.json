@@ -25,7 +25,7 @@
     "missions",
     "clues"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://sneakretagent.com/ai",
   "supportUrl": "https://sneakretagent.com/ai#support",
   "privacyPolicyUrl": "https://sneakretagent.com/privacy",
