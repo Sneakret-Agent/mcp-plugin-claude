@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sneakret-agent": {
+      "type": "http",
+      "url": "https://mcp.sneakretagent.com"
+    }
+  }
+}

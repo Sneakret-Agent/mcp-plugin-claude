@@ -1,0 +1,15 @@
+{
+  "name": "sneakret-agent",
+  "description": "The Sneakret Agent plugin for Claude.",
+  "owner": {
+    "name": "Lemuridae Labs",
+    "email": "support@sneakretagent.com"
+  },
+  "plugins": [
+    {
+      "name": "sneakret-agent",
+      "source": "./",
+      "description": "Plan, write and review spy-themed walking missions for your town, park, campus or venue in conversation, using your organization's Sneakret Agent account."
+    }
+  ]
+}

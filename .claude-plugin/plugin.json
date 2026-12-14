@@ -1,0 +1,33 @@
+{
+  "name": "sneakret-agent",
+  "displayName": "Sneakret Agent",
+  "version": "1.0.0",
+  "description": "Plan, write and review spy-themed walking missions for your town, park, campus or venue in conversation, using your organization's Sneakret Agent account.",
+  "author": {
+    "name": "Lemuridae Labs",
+    "email": "support@sneakretagent.com",
+    "url": "https://sneakretagent.com"
+  },
+  "homepage": "https://sneakretagent.com",
+  "repository": "https://github.com/Sneakret-Agent/mcp-plugin-claude",
+  "license": "MIT",
+  "keywords": [
+    "walking tour",
+    "scavenger hunt",
+    "puzzle hunt",
+    "tourism",
+    "visitor center",
+    "museum",
+    "parks",
+    "history",
+    "education",
+    "travel",
+    "missions",
+    "clues"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://sneakretagent.com/ai",
+  "supportUrl": "https://sneakretagent.com/ai#support",
+  "privacyPolicyUrl": "https://sneakretagent.com/privacy",
+  "termsOfServiceUrl": "https://sneakretagent.com/terms"
+}
