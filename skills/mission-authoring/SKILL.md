@@ -32,7 +32,7 @@ Good clues are answered by looking at something at the stop: a date on a plaque,
 - `count`: count something visible. The answer is a number.
 - `inscription`: a word or date carved or written at the place.
 - `cipher`, `contact_code`, `wheel`: the answer is encoded; players decode it with something found at the stop.
-- `search`, `cross`, `sequence`: word games; the answer is their word list (send it in `settings.words`).
+- `search`, `cross`, `sequence`: word games; the answer is their word list (send it as `words` in the clue's `settings`).
 - `then_now`: compare an old photo with today. The photo is uploaded in the studio.
 - `compass`, `tag`, `tiles`, `lock`: see the studio's clue editor for their settings.
 
@@ -40,11 +40,11 @@ Which clue types an organization can use depends on its plan. When a tool says a
 
 ## Ways to play: Solo and Team
 
-A mission can be played Solo, one agent on one phone, and in Team play, where a Lead starts a team on their phone and friends join on theirs, up to the team size in `team_play.max`. A party is several teams on one mission together, such as a school trip or a wedding: the organization opens one in the studio or Mission Maker when its plan includes party play, and it uses the mission's team settings. New missions start with Solo and Team both offered, and `create_mission` says so. Read the mission's `team_play` with `get_mission` and change it with `update_mission`; only the fields you send change.
+A mission can be played Solo, one agent on one phone, and in Team play, where a Lead starts a team on their phone and friends join on theirs, up to the team size, `max` in `team_play`. A party is several teams on one mission together, such as a school trip or a wedding: the organization opens one in the studio or Mission Maker when its plan includes party play, and it uses the mission's team settings. New missions start with Solo and Team both offered, and `create_mission` says so. Read the mission's `team_play` with `get_mission` and change it with `update_mission`; only the fields you send change.
 
 - Offer Team for missions that groups play: families, friends, school groups, work outings. Leave it on unless the person says otherwise or the walk suits only one person at a time.
 - In Team play, each stop's clue can be split among the agents' phones (`team_split` deal, the default), so the team has to talk it through, or shown whole on every phone (shared). Only these clue types can be split: letter tiles (`tiles`), code lock (`lock`), word search (`search`), crossword strip (`cross`) and cipher wheel (`wheel`) in shift mode. Any other type plays shared whatever the stop says.
-- A split clue gives each agent some of its pieces: a tile, a dial, a row of letters or a word. Give it at least as many pieces as the largest team (`team_play.max`), or some agents get nothing at that stop: a five-letter word for five agents, not a three-dial lock.
+- A split clue gives each agent some of its pieces: a tile, a dial, a row of letters or a word. Give it at least as many pieces as the largest team (`max` in `team_play`), or some agents get nothing at that stop: a five-letter word for five agents, not a three-dial lock.
 - When a stop's clue choices mix types that can and can't be split, a team splits it on some runs and not others. Keep each stop's choices to one kind when Team is on.
 - `lead_note` is a short note the Lead reads before the team sets off, such as where to gather or which entrance to use. It is translated like the rest of the mission.
 - The organization's plan decides whether Team play publishes. Without it, Team can be test played in the studio and the mission publishes for solo play only; the tools say when that applies.

@@ -8,7 +8,7 @@ description: "Read Sneakret Agent analytics, ratings and operations, and turn th
 ## How to work
 
 1. Ask which period matters (the last 30 days if they don't say) and whether one mission or operation is the focus.
-2. Call `get_analytics` for the period. It returns starts, finishes, clues solved, languages and countries, per-mission counts, ratings and recent comments. `analytics.ways` splits starts and finishes by Solo, Team and Party and counts the agents who played in a team or party; a mission's row carries the same split once a team has played it.
+2. Call `get_analytics` for the period. It returns starts, finishes, clues solved, languages and countries, per-mission counts, ratings and recent comments. `ways` in the analytics splits starts and finishes by Solo, Team and Party and counts the agents who played in a team or party; a mission's row carries the same split once a team has played it.
 3. For an event or season, call `list_operations` and `get_operation` to see which missions belong to it and how its prizes were collected. To change an operation, use the operation-planning skill.
 4. For a mission that looks weak, call `get_mission` and `check_mission` to see its stops and the Spymaster's notes.
 
