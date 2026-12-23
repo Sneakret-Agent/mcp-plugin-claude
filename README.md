@@ -1,21 +1,21 @@
 # Sneakret Agent
 
-Sneakret Agent turns a town, park, campus or venue into self-guided, spy-themed walking missions that visitors play on their phones. This plugin connects Claude to your organization's Sneakret Agent account, so you can plan a mission in conversation, write its stops and clues, group missions into an operation for a season or event, see how missions are doing, and review machine translations. Everything Claude makes is saved as a draft. Your team reviews it and publishes it in the Sneakret Agent studio.
+Sneakret Agent turns a town, park, campus or venue into self-guided, spy-themed walking missions that visitors play on their phones. This plugin connects Claude to your organization's Sneakret Agent account, so you can plan a mission in conversation, write its stops and clues, group missions into an operation for a season or event, see how missions are doing, and review machine translations. What Claude writes is saved as a draft. It goes live only when you say to publish it, here or in the Sneakret Agent studio.
 
 ## What's in this plugin
 
 - **The Sneakret Agent connector**, the MCP service at https://mcp.sneakretagent.com. It runs on Sneakret Agent's servers; nothing is installed or run on your computer.
 - **4 skills** that show Claude how to do larger jobs with the connector's tools:
-  - `mission-authoring`: Plan and write a walking mission with the Sneakret Agent tools, from places to clues, ready for the team to publish in the studio.
-  - `mission-oversight`: Read Sneakret Agent analytics, ratings and operations, and turn them into a short summary with suggestions for the team.
-  - `operation-planning`: Group Sneakret Agent missions into an operation for a season or event, such as a winter operation, with its look, dates and prizes, ready for the team to publish in the studio.
-  - `translation-review`: Read a Sneakret Agent mission's machine translations beside the original and suggest corrections for the team to make in the studio.
+  - `mission-authoring`: Plan and write a walking mission with the Sneakret Agent tools, from places to clues, ready for the organization to check and publish.
+  - `mission-oversight`: Read Sneakret Agent analytics, ratings and operations, and turn them into a short summary with suggestions for the organization.
+  - `operation-planning`: Group Sneakret Agent missions into an operation for a season or event, such as a winter operation, with its look, dates and prizes, ready for the organization to check and publish.
+  - `translation-review`: Read a Sneakret Agent mission's machine translations beside the original and suggest corrections for the organization to make in the studio.
 
 ## Before you start
 
 - You need a Sneakret Agent organization and a studio account in it. You can [start one for free](https://sneakretagent.com/sign-up).
 - The first time Claude uses the connector, you sign in to Sneakret Agent, pick your organization and choose whether Claude can only read, or can also make changes.
-- What you can do depends on your organization's plan and your role. Publishing, printing, billing and the team stay in the studio.
+- What you can do depends on your organization's plan and your role. Claude can also publish when you say so, change who can open a mission or operation, and pause, archive or restore it, which applies at once, and make the secret codes that open a private one. Printing, billing and the team stay in the studio.
 - An owner can turn AI Integration (MCP) off, or stop connected apps from making changes, under Settings in the studio.
 
 ## Install
